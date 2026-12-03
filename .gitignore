@@ -1,0 +1,33 @@
+# Runtime state, original private data, credentials and backups
+/data/
+/demo-data/
+/private/
+phones.json
+users.json
+user.json
+sales.json
+returns.json
+warranties.json
+products.json
+inventory.json
+*.last-valid.json
+*_backups/
+*_migration/
+.*.lock
+*.tmp
+*.bak
+*.before-recovery-*
+# Personal scratch and generated output
+practice.py
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.log
+*.mp4
+*.avi
+# Fictional fixtures are deliberately versioned.
+!fixtures/*.json
