@@ -453,7 +453,7 @@ class BansabCLI:
         if not groups:
             self.say("No phone groups recorded yet.")
         for group in groups:
-            status = "Depleted" if group["available"] == 0 else ("Low stock" if group["low_stock"] else "In stock")
+            status = "Out of stock" if group["available"] == 0 else ("Low stock" if group["low_stock"] else "In stock")
             self.say(f"{group['brand']} | {group['model']} | {group['storage']} | Available: {group['available']} | "
                      f"Sold: {group['sold']} | Threshold: {group['threshold']} | {status}")
 

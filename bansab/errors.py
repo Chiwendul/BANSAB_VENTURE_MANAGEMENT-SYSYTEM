@@ -35,3 +35,4 @@ class DataError(PersistenceError):
 
 class LockError(PersistenceError):
     pass
+

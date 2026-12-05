@@ -17,7 +17,7 @@ inventory.json
 *.tmp
 *.bak
 *.before-recovery-*
-# Personal scratch and generated output
+# Personal
 practice.py
 __pycache__/
 *.py[cod]
