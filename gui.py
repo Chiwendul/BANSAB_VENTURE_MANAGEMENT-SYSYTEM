@@ -10,9 +10,9 @@ import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 from typing import Callable
 
-from . import theme
-from .errors import BansabError, BelowCostConfirmationRequired
-from .services import AppService
+from bansab import theme
+from bansab.errors import BansabError, BelowCostConfirmationRequired
+from bansab.services import AppService
 
 APP_TITLE = "Bansab Ventures Phone Inventory and Sales Management System"
 
