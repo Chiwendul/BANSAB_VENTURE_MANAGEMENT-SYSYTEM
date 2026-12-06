@@ -829,7 +829,7 @@ class BansabApp:
             iid = str(index)
             self._backup_paths[iid] = item["path"]
             tree.insert("", "end", iid=iid, values=[item["name"], item["created_at"]])
-        ttk.Label(backups_tab, text="Recovery is an explicit offline operation. Close the application and follow docs/MIGRATION.md.\n"
+        ttk.Label(backups_tab, text="Recovery is an explicit offline operation. Close the application and see the backup recovery instructions in README.md.\n"
                   "No backup is restored automatically, and a live dataset lock must never be bypassed.",
                   style="Muted.TLabel", wraplength=760).pack(anchor="w", pady=(5, 0))
         source_bar = ttk.Frame(migration_tab)

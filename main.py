@@ -568,7 +568,7 @@ class BansabCLI:
             result = self.service.validate_backup(self.session, self.ask("Backup JSON path: "))
             self.say(f"Backup valid: {result['valid']} | Schema: {result['schema_version']} | "
                      f"Phones: {result['phones']} | Sales: {result['sales']} | Users: {result['users']}")
-            self.say("Recovery is an explicit offline operation; follow docs/MIGRATION.md.")
+            self.say("Recovery is an explicit offline operation; see the backup recovery instructions in README.md.")
         else:
             raise ValidationError("Choose a displayed settings action.")
 
