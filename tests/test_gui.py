@@ -15,8 +15,7 @@ import unittest
 from unittest.mock import patch
 
 from gui import BansabApp
-from bansab.services import AppService
-
+from bansab.core import AppService
 ADMIN_PASS = "fictional administrator test passphrase"
 STAFF_PASS = "fictional temporary salesperson passphrase"
 CHANGED_PASS = "fictional changed salesperson passphrase"

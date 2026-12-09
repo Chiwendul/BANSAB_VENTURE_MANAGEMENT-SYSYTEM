@@ -15,7 +15,7 @@ from bansab.errors import (AuthenticationError, BelowCostConfirmationRequired,
                            ConflictError, DataError, PermissionDenied,
                            PersistenceError, ValidationError)
 from bansab.models import Phone, validate_state
-from bansab.services import AppService, LOGIN_FAILURE
+from bansab.core import AppService, LOGIN_FAILURE
 
 ADMIN_PASSWORD = 'Fictional manager passphrase 42'
 TEMP_PASSWORD = 'Fictional temporary passphrase 17'

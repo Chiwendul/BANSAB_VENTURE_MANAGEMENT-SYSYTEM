@@ -12,8 +12,7 @@ from typing import Callable
 
 from bansab import theme
 from bansab.errors import BansabError, BelowCostConfirmationRequired
-from bansab.services import AppService
-
+from bansab.core import AppService
 APP_TITLE = "Bansab Ventures Phone Inventory and Sales Management System"
 
 

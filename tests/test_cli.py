@@ -15,8 +15,7 @@ import warnings
 
 from main import BansabCLI, clear_terminal, hidden_password, main
 from bansab.errors import BansabError, PersistenceError
-from bansab.services import AppService
-
+from bansab.core import AppService
 
 ADMIN_PASSWORD = "Fictional admin passphrase 64"
 TEMP_PASSWORD = "Fictional temporary passphrase 64"

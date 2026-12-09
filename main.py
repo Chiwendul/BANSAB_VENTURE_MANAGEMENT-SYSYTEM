@@ -11,7 +11,7 @@ from decimal import Decimal
 from typing import Any
 
 from bansab.errors import BansabError, BelowCostConfirmationRequired, ValidationError
-from bansab.services import AppService
+from bansab.core import AppService
 
 
 def hidden_password(prompt: str) -> str:

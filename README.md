@@ -213,7 +213,7 @@ than live business records.
 | `bansab/models.py` | Data models and validation |
 | `bansab/auth.py` | Password hashing and authentication |
 | `bansab/storage.py` | JSON storage, locking and backups |
-| `bansab/services.py` | Shared business logic and permissions |
+| `bansab/core.py` | Shared business logic and permissions used by both the CLI and GUI |
 | `bansab/reports.py` | Sales reports and stock calculations |
 | `bansab/migration.py` | Legacy inventory migration |
 | `bansab/theme.py` | Navy and gold GUI styling |
