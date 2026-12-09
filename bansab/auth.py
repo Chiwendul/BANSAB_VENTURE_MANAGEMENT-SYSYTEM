@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Standard-library password hashing; no default account or production password."""
 
 import hashlib

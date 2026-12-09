@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Read-only legacy inventory reconciliation.
 
 The importer never writes its source, invents an identifier, or reconstructs a

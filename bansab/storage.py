@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Single-document JSON transactions, validation, backups and process locking.
 
 The successful os.replace of the authoritative file is the commit point. The

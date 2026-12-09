@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Safe, user-facing application errors. Never include credential material."""
 
 

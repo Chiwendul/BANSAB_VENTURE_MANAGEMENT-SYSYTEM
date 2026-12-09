@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Tkinter was used.
 
 The GUI contains presentation and interaction code only. .

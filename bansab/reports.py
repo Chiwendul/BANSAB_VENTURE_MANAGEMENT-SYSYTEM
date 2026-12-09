@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Pure calendar-boundary and stock/report calculations over sale snapshots."""
 
 from datetime import date, datetime, time, timedelta

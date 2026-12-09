@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Immutable domain records and shared validation for state and input.
 
 Money is always Decimal in Python and canonical decimal text in JSON. IDs are

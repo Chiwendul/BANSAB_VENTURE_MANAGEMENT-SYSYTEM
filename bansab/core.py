@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """The only business API used by both interfaces.
 
 Every authorised operation checks the current persisted account, active flag,

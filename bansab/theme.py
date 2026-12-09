@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Reusable navy-and-gold palette for the local Tkinter application."""
 from tkinter import font as tkfont, ttk
 

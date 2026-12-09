@@ -1,3 +1,8 @@
+# AI Acknowledgement:
+# ChatGPT was used to assist
+# review indentaions errors, explanation of python concepts
+# testing guidance, learning Git commands.
+
 """Interactive terminal menus. All business decisions belong to AppService."""
 from __future__ import annotations
 
